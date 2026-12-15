@@ -1,0 +1,13 @@
+/* Phase 1: minimal reset only.
+   Phase 2 will add the terminal theme (dark colors, fonts, cursor blink). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+}
