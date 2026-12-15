@@ -18,5 +18,10 @@ build/
 *.swp
 *.swo
 
-# Local planning doc — do not push
+# Local planning / context docs — do not push
+PLAN.md
+AGENT.md
+MEMORY.md
 plan.md
+
+# Local planning / context docs (Windows case-insensitive):
