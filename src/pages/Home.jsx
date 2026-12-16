@@ -1,5 +1,6 @@
 // Hero: terminal prompt + name + tagline with "backend AI developer" +
-// CTAs. Blinking cursor CSS class .cursor already in index.css.
+// CTAs. Cursor blink uses React state + CSS .cursor (already in index.css).
+import React from 'react';
 function Home() {
   const [typed, setTyped] = React.useState('');
   const tagline = 'backend AI developer — building real-world AI products';
@@ -28,8 +29,7 @@ function Home() {
   return (
     <main className="page container">
       <p className="mono muted">
-        >{' '} Shivansh Pandey{' '}
-        <span className={cursorVisible ? 'cursor' : ''} aria-hidden="true" />
+        <span className="terminal-arrow" aria-hidden="true"></span> Shivansh Pandey
       </p>
 
       <h1 className="page-title" style={{ margin: '1rem 0 1rem' }}>
