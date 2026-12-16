@@ -92,9 +92,6 @@ function Skills() {
             </li>
           ))}
         </ul>
-        <p style={{ fontSize: '0.8rem', color: 'var(--muted)', marginTop: '0.75rem' }}>
-          * Elementary proficiency.
-        </p>
       </div>
     </main>
   );

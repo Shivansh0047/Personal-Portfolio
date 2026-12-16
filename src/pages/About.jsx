@@ -69,5 +69,4 @@ function About() {
   );
 }
 
-exports = About;
 export default About;

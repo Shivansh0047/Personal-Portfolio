@@ -74,7 +74,7 @@ function Home() {
           </p>
 
           <p className="muted" style={{ fontSize: '0.95rem', marginBottom: '2rem', lineHeight: 1.6 }}>
-            Fascinated by how massive corporations scale infrastructure and operate complex distributed systems behind the scenes. I believe AI, when paired with rock-solid backend architecture, can transform applications into autonomous systems. B.Tech ECE @ IIIT Una (CGPA 9.17).
+            Fascinated by how massive corporations scale infrastructure and operate complex distributed systems behind the scenes. I build high-performance backend systems and have published peer-reviewed research in IEEE Transactions on Industrial Informatics. B.Tech ECE @ IIIT Una (CGPA 9.17).
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -134,7 +134,7 @@ function Home() {
           <strong style={{ fontSize: '0.95rem', color: 'var(--fg)' }}>Distributed Backends & LLM Workflows</strong>
         </div>
         <div>
-          <span className="mono muted" style={{ fontSize: '0.75rem', display: 'block' }}>RESEARCH_FLAGSHIP</span>
+          <span className="mono muted" style={{ fontSize: '0.75rem', display: 'block' }}>PUBLISHED_RESEARCH</span>
           <strong style={{ fontSize: '0.95rem', color: 'var(--accent)' }}>IEEE Transactions (CSHD-Net)</strong>
         </div>
         <div>

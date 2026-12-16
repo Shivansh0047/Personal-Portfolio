@@ -24,7 +24,7 @@ function Nav() {
     <header className="site-nav">
       <div className="container nav-inner">
         <a href="#hero" onClick={(e) => scrollToSection(e, '#hero')} className="nav-logo mono">
-          <span className="accent">&gt;</span> shivansh<span className="muted">.dev</span>
+          <span className="accent">&gt;</span> shivansh_pandey
         </a>
 
         <button

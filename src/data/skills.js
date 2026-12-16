@@ -1,9 +1,9 @@
-// Skill groups from the résumé. `*` in the résumé = elementary proficiency (noted per item).
+// Skill groups from the résumé.
 
 export const skillGroups = [
   {
     title: 'Languages',
-    items: ['Python', 'C++', 'C', 'JavaScript', 'SQL*'],
+    items: ['Python', 'C++', 'C', 'JavaScript', 'SQL'],
   },
   {
     title: 'ML & DL',
@@ -16,7 +16,7 @@ export const skillGroups = [
       'Transfer Learning',
       'Image Segmentation',
       'Decision Trees',
-      'Reinforcement Learning*',
+      'Reinforcement Learning',
     ],
   },
   {
@@ -27,8 +27,8 @@ export const skillGroups = [
     title: 'Databases',
     items: [
       'MongoDB',
-      'MySQL*',
-      'PostgreSQL*',
+      'MySQL',
+      'PostgreSQL',
       'Firebase',
       'Qdrant',
       'Pinecone',
