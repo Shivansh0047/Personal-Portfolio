@@ -1,23 +1,31 @@
 import { useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
 
 const links = [
-  { to: '/', label: 'Home' },
-  { to: '/about', label: 'About' },
-  { to: '/projects', label: 'Projects' },
-  { to: '/skills', label: 'Skills' },
-  { to: '/contact', label: 'Contact' },
+  { href: '#hero', label: 'Home' },
+  { href: '#about', label: 'About' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#contact', label: 'Contact' },
 ];
 
 function Nav() {
   const [open, setOpen] = useState(false);
 
+  const scrollToSection = (e, href) => {
+    e.preventDefault();
+    setOpen(false);
+    const element = document.querySelector(href);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <header className="site-nav">
       <div className="container nav-inner">
-        <Link to="/" className="nav-logo mono" onClick={() => setOpen(false)}>
+        <a href="#hero" onClick={(e) => scrollToSection(e, '#hero')} className="nav-logo mono">
           <span className="accent">&gt;</span> shivansh<span className="muted">.dev</span>
-        </Link>
+        </a>
 
         <button
           type="button"
@@ -31,17 +39,14 @@ function Nav() {
 
         <nav className={`nav-links${open ? ' nav-links-open' : ''}`} aria-label="Primary">
           {links.map((link) => (
-            <NavLink
-              key={link.to}
-              to={link.to}
-              end={link.to === '/'}
-              className={({ isActive }) =>
-                `nav-link mono${isActive ? ' nav-link-active' : ''}`
-              }
-              onClick={() => setOpen(false)}
+            <a
+              key={link.href}
+              href={link.href}
+              onClick={(e) => scrollToSection(e, link.href)}
+              className="nav-link mono"
             >
               {link.label}
-            </NavLink>
+            </a>
           ))}
           <span className="nav-actions">
             <a
