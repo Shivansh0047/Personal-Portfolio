@@ -23,7 +23,7 @@ function Projects() {
         {projects.map((proj) => (
           <article key={proj.id} className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
             <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem', marginBottom: '0.5rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', marginBottom: '0.5rem' }}>
                 <h2 style={{ fontSize: '1.25rem', fontWeight: 600 }}>{proj.title}</h2>
                 {proj.live && (
                   <a
@@ -31,7 +31,7 @@ function Projects() {
                     target="_blank"
                     rel="noreferrer"
                     className="tag"
-                    style={{ color: 'var(--accent)', borderColor: 'var(--accent)', textDecoration: 'none' }}
+                    style={{ color: 'var(--accent)', borderColor: 'var(--accent)', textDecoration: 'none', whiteSpace: 'nowrap', flexShrink: 0 }}
                   >
                     {proj.liveLabel || 'Live'} ↗
                   </a>
@@ -55,14 +55,14 @@ function Projects() {
               </div>
             </div>
 
-            <div style={{ display: 'flex', gap: '0.75rem', paddingTop: '1rem', borderTop: '1px solid var(--border)' }}>
+            <div style={{ display: 'flex', gap: '0.75rem', paddingTop: '1rem', borderTop: '1px solid var(--border)', flexWrap: 'wrap' }}>
               {proj.github && (
                 <a
                   href={proj.github}
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn-ghost"
-                  style={{ fontSize: '0.85rem', padding: '0.4rem 0.8rem' }}
+                  style={{ fontSize: '0.85rem', padding: '0.4rem 0.8rem', whiteSpace: 'nowrap' }}
                 >
                   GitHub Repo ↗
                 </a>
@@ -73,7 +73,7 @@ function Projects() {
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn-ghost"
-                  style={{ fontSize: '0.85rem', padding: '0.4rem 0.8rem' }}
+                  style={{ fontSize: '0.85rem', padding: '0.4rem 0.8rem', whiteSpace: 'nowrap' }}
                 >
                   Backend Repo ↗
                 </a>
@@ -84,7 +84,7 @@ function Projects() {
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn-primary"
-                  style={{ fontSize: '0.85rem', padding: '0.4rem 0.8rem' }}
+                  style={{ fontSize: '0.85rem', padding: '0.4rem 0.8rem', whiteSpace: 'nowrap' }}
                 >
                   View Publication ↗
                 </a>
