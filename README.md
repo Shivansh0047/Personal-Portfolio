@@ -7,7 +7,7 @@ Designed for an internship and job hunt in backend systems, distributed backends
 ---
 
 ## 🚀 Live Demo
-*(Will be added once deployed on Render)*
+[https://personal-portfolio-7v8y.onrender.com/](https://personal-portfolio-7v8y.onrender.com/)
 
 ---
 
@@ -36,33 +36,3 @@ Personal-Portfolio/
 ├── package.json            # Dependencies & build scripts
 └── vite.config.js          # Vite configuration
 ```
-
----
-
-## 💻 Running Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Shivansh0047/Personal-Portfolio.git
-   cd Personal-Portfolio
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
-
----
-
-## 📄 License
-MIT License — see [LICENSE](LICENSE) for details.
