@@ -1,10 +1,10 @@
-// Hero: terminal prompt + name + tagline with "backend AI developer" +
-// CTAs. Cursor blink uses React state + CSS .cursor (already in index.css).
+// Hero: terminal prompt + name + tagline + profile photo + CTAs
 import React from 'react';
+import profile from '../assets/Profile.JPG';
+
 function Home() {
   const [typed, setTyped] = React.useState('');
   const tagline = 'backend AI developer — building real-world AI products';
-  const [cursorVisible, setCursorVisible] = React.useState(true);
 
   // Typewriter effect
   React.useEffect(() => {
@@ -15,47 +15,64 @@ function Home() {
         }
         return prev;
       });
-    }, 80);
-    setCursorVisible(true);
+    }, 70);
     return () => clearInterval(interval);
-  }, []);
-
-  // Blink cursor every 500ms
-  React.useEffect(() => {
-    const timer = setInterval(() => setCursorVisible((v) => !v), 500);
-    return () => clearInterval(timer);
   }, []);
 
   return (
     <main className="page container">
-      <p className="mono muted">
-        <span className="terminal-arrow" aria-hidden="true"></span> Shivansh Pandey
-      </p>
+      <div
+        style={{
+          display: 'flex',
+          flexDirection: 'row',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '2.5rem',
+          flexWrap: 'wrap',
+        }}
+      >
+        <div style={{ flex: '1 1 400px' }}>
+          <p className="mono muted" style={{ marginBottom: '0.5rem' }}>
+            <span className="terminal-arrow" aria-hidden="true">&gt;</span> whoami
+          </p>
 
-      <h1 className="page-title" style={{ margin: '1rem 0 1rem' }}>
-        Shivansh Pandey
-      </h1>
+          <h1 className="page-title" style={{ fontSize: 'clamp(2rem, 4vw, 3.2rem)', margin: '0 0 0.75rem' }}>
+            Shivansh Pandey
+          </h1>
 
-      <p style={{ marginBottom: '1rem', fontSize: '1.1rem' }}>
-        {typed || 'backend AI developer'} — building real-world AI products
-      </p>
+          <p style={{ fontSize: '1.15rem', lineHeight: 1.6, marginBottom: '1.5rem', color: 'var(--fg)' }}>
+            {typed || 'backend AI developer'} — building real-world AI products. B.Tech ECE @ IIIT Una (CGPA 9.17).
+          </p>
 
-      <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem' }}>
-        <a
-          href="#projects"
-          className="btn btn-primary"
-          style={{ marginRight: '0.5rem' }}
-        >
-          View Projects
-        </a>
-        <a
-          href="https://drive.google.com/file/d/1H7nD0xNMpEFcgAXDjZ5dMloMjcIb82XZ/view?usp=sharing"
-          target="_blank"
-          rel="noreferrer"
-          className="btn btn-ghost"
-        >
-          Résumé
-        </a>
+          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+            <a href="#projects" className="btn btn-primary">
+              View Projects
+            </a>
+            <a
+              href="https://drive.google.com/file/d/1H7nD0xNMpEFcgAXDjZ5dMloMjcIb82XZ/view?usp=sharing"
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-ghost"
+            >
+              Résumé ↗
+            </a>
+          </div>
+        </div>
+
+        <div style={{ flex: '0 0 auto', display: 'flex', justifyContent: 'center' }}>
+          <img
+            src={profile}
+            alt="Shivansh Pandey"
+            style={{
+              width: '220px',
+              height: '220px',
+              borderRadius: '50%',
+              objectFit: 'cover',
+              border: '3px solid var(--accent)',
+              boxShadow: '0 0 30px var(--accent-glow)',
+            }}
+          />
+        </div>
       </div>
     </main>
   );
