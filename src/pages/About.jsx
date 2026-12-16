@@ -1,26 +1,26 @@
-// About: education, experience, and achievements
+// About: education, experience, and achievements with high-signal engineering phrasing
 import React from 'react';
 
 function About() {
   return (
     <main className="page container">
       <p className="mono muted">
-        &gt; about<span className="cursor" aria-hidden="true" />
+        &gt; cat ./about_me.log<span className="cursor" aria-hidden="true" />
       </p>
 
-      <h1 className="page-title">About Me</h1>
+      <h1 className="page-title">System Architecture & Background</h1>
       <p className="muted" style={{ marginBottom: '2rem', maxWidth: '700px' }}>
-        Electronics & Communication Engineering undergraduate at IIIT Una with a strong focus on backend systems, agentic AI, and computer vision research.
+        A look into my academic foundations, hands-on research in computer vision and weak supervision, and competitive programming pedigree.
       </p>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem', marginBottom: '2rem' }}>
         {/* Education Card */}
         <div className="card">
-          <h2 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'var(--accent)' }}>Education</h2>
+          <h2 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'var(--accent)' }}>// Education</h2>
           <div style={{ marginBottom: '1rem' }}>
             <strong style={{ fontSize: '1.05rem' }}>B.Tech in Electronics & Communication Engineering</strong>
             <p className="muted" style={{ fontSize: '0.9rem' }}>Indian Institute of Information Technology, Una</p>
-            <p className="mono accent" style={{ fontSize: '0.85rem', marginTop: '0.2rem' }}>2024 – Present · CGPA: 9.17</p>
+            <p className="mono accent" style={{ fontSize: '0.85rem', marginTop: '0.2rem' }}>2024 – Present · CGPA: 9.17 / 10</p>
           </div>
           <div>
             <strong style={{ fontSize: '1.05rem' }}>Senior Secondary (Class XII), CBSE</strong>
@@ -31,13 +31,13 @@ function About() {
 
         {/* Experience Card */}
         <div className="card">
-          <h2 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'var(--accent)' }}>Experience</h2>
+          <h2 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'var(--accent)' }}>// R&D Experience</h2>
           <div>
             <strong style={{ fontSize: '1.05rem' }}>Research Intern</strong>
             <p className="muted" style={{ fontSize: '0.9rem' }}>IIT Mandi (Remote)</p>
             <p className="mono accent" style={{ fontSize: '0.85rem', marginTop: '0.2rem' }}>Dec 2025 – Jun 2026</p>
             <p style={{ fontSize: '0.9rem', marginTop: '0.5rem', lineHeight: 1.6, color: 'var(--muted)' }}>
-              Developed Hybrid Weakly Supervised Object Detection (WSOD) framework generating 16K pseudo-labels. Designed dual-head YOLOv26s architecture achieving 0.889 mAP@50 and 98% hazard classification accuracy.
+              Engineered a Hybrid Weakly Supervised Object Detection (WSOD) pipeline eliminating manual bounding boxes and generating 16K pseudo-labels via EfficientNet-B3. Designed a dual-head YOLOv26s architecture achieving 0.889 mAP@50 and 98% hazard classification accuracy.
             </p>
           </div>
         </div>
@@ -45,7 +45,7 @@ function About() {
 
       {/* Achievements Card */}
       <div className="card">
-        <h2 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'var(--accent)' }}>Achievements & Leadership</h2>
+        <h2 style={{ fontSize: '1.2rem', marginBottom: '1rem', color: 'var(--accent)' }}>// Milestones & Leadership</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1rem' }}>
           <div>
             <ul style={{ paddingLeft: '1.2rem', lineHeight: 1.8, color: 'var(--muted)', fontSize: '0.95rem' }}>
@@ -60,7 +60,7 @@ function About() {
               <li><strong>AI/ML Community Head & Advisor</strong>, Aavesh Tech Club (2025–2026)</li>
               <li><strong>CP Expert</strong>, ACM IIIT Una (2026–Present)</li>
               <li><strong>Book Society Head</strong> (2025–Present)</li>
-              <li>IEEE Transactions on Industrial Informatics Publication (CSHD-Net)</li>
+              <li>Published Author in <em>IEEE Transactions on Industrial Informatics</em> (CSHD-Net)</li>
             </ul>
           </div>
         </div>
@@ -69,4 +69,5 @@ function About() {
   );
 }
 
+exports = About;
 export default About;
